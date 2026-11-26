@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+digit_model.keras
+.DS_Store
